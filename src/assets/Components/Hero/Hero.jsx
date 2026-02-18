@@ -256,7 +256,7 @@ const Hero = () => {
                                     <span className="w-3 h-3 rounded-full bg-emerald-500 hover:bg-emerald-400 transition cursor-pointer" title="Maximize"></span>
                                 </div>
                                 <img 
-                                    src="/src/assets/salon1.jpg" 
+                                    src="/salon1.jpg" 
                                     alt="Modern, high-performance web design mockup showing a clean landing page layout." 
                                     className="w-full h-auto rounded-lg object-cover aspect-[4/3]"
                                 />
