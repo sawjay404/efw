@@ -1,0 +1,25 @@
+/* Add this code to src/index.css */
+
+@import "tailwindcss";
+
+/* --- Custom Swiper Styles --- */
+
+/* Set the color for arrows and dots to white */
+:root {
+  --swiper-navigation-color: #ffffff;
+  --swiper-pagination-color: #ffffff;
+}
+
+/* Hide navigation buttons (arrows) by default */
+.swiper-button-prev,
+.swiper-button-next {
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+}
+
+/* Show buttons when hovering over the main swiper container */
+.swiper:hover .swiper-button-prev,
+.swiper:hover .swiper-button-next {
+  opacity: 1;
+}
+
